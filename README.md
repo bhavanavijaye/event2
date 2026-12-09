@@ -3,7 +3,7 @@
 > Planning an event means juggling schedule, budget and tasks, and mistakes are easy to miss.
 > **Event War Room** puts three AI agents on the job, and one of them exists only to argue with the other two.
 
-**🔗 Live demo:** https://YOUR-SITE.vercel.app  <!-- replace -->
+**🔗 Live demo:[** https://YOUR-SITE.vercel.app  <!-- replace -->](https://event2-dusky.vercel.app/)
 
 ## How it works
 
